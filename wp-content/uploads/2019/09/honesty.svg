@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="390px" height="234px" viewBox="0 0 390 234" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>Group 2</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard" transform="translate(-952.000000, -549.000000)">
+            <g id="Group-2" transform="translate(951.000000, 546.000000)">
+                <text id="Tone-of-Voice" transform="translate(44.179837, 203.883975) rotate(-720.000000) translate(-44.179837, -203.883975) " font-family="HelveticaNeue, Helvetica Neue" font-size="14" font-weight="normal" fill="#4F392B">
+                    <tspan x="1.60783723" y="208.883975">Tone of Voice</tspan>
+                </text>
+                <rect id="Rectangle" fill="#DCA27F" fill-rule="nonzero" transform="translate(107.219256, 195.566987) rotate(-480.000000) translate(-107.219256, -195.566987) " x="61.7192564" y="194.566987" width="91" height="2"></rect>
+                <text id="Art-Direction" transform="translate(352.820163, 205.616025) rotate(-360.000000) translate(-352.820163, -205.616025) " font-family="HelveticaNeue, Helvetica Neue" font-size="14" font-weight="normal" fill="#4F392B">
+                    <tspan x="313.320163" y="210.616025">Art Direction</tspan>
+                </text>
+                <rect id="Rectangle" fill="#DCA27F" fill-rule="nonzero" transform="translate(294.280744, 196.433013) rotate(-240.000000) translate(-294.280744, -196.433013) " x="248.780744" y="195.433013" width="91" height="2"></rect>
+                <circle id="Oval" fill="#FFFFFF" fill-rule="nonzero" cx="201" cy="139" r="84"></circle>
+                <text id="Honesty" font-family="HelveticaNeue-Medium, Helvetica Neue" font-size="14" font-weight="400" fill="#4F392B">
+                    <tspan x="175.288" y="145">Honesty</tspan>
+                </text>
+                <text id="Design" font-family="HelveticaNeue, Helvetica Neue" font-size="14" font-weight="normal" fill="#4F392B">
+                    <tspan x="180.349" y="13">Design</tspan>
+                </text>
+                <rect id="Rectangle" fill="#DCA27F" fill-rule="nonzero" x="156" y="33" width="91" height="2"></rect>
+            </g>
+        </g>
+    </g>
+</svg>
